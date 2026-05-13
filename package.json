@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "mocha": "^11.7.5"
+  },
+  "name": "app-login_johnpollette",
+  "version": "1.0.0",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "test": "mocha"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module"
+}
