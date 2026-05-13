@@ -6,18 +6,18 @@
 const usuarios = [
     {   nome: 'John',
         login: 'john@teste.com',
-        senha:1234
+        senha: '1234'
 
 },
 {
         nome: 'Paula',
         login: 'paula@teste.com',
-        senha:4321
+        senha: '4321'
 },
 {
-    nome: 'Thomas',
+        nome: 'Thomas',
         login: 'thomas@teste.com',
-        senha:2468
+        senha: '2468'
 }]
 
 /*
@@ -32,14 +32,39 @@ Preciso de uma função capaz de receber duas entradas:
  deverá ser exibida.
 */
 
-export function loginUsuario(loginUsuario, senhaUsuario){
-    let encontrado = 'usuario nao encontrado';
+/*
+Pensamento logico
+1- entradas (o que e informado)
+-Login
+-Senha
+
+2- Regras (Regras quanto ao que foi informado, 
+nao sao regras de negocio)
+-Login e senha sao alphanumericos
+-
+
+3-Processamnto (Como o computador deve tomar decisoes)
+-Se ao percorrer a lista encontrar um usuario com login e senha iguais 
+ao informado, retornar "usuario logado com sucesso"
+-Se nenhum usuario corresponder apos percorrer toda a lista retornar
+"usuario nao encontrado"
+
+4-Saidas (O que o comp deve trazer como resposta)
+- usuario logado com sucesso
+-usuario nao encontrado
+
+*/ 
+
+export function realizarLogin(login, senha){
+    let encontrado = 'Usuário não encontrado.';
+
     usuarios.forEach(function(usuario){
-    if(usuario.login == loginUsuario && usuario.senha == senhaUsuario){
+    if(usuario.login == login && usuario.senha == senha){
     
-    return 'Usuario logado com sucesso';
+    encontrado = 'Usuario logado com sucesso';
 }
-return encontrado;
+
 
 });
+return encontrado;
 }
